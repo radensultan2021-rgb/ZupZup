@@ -1,0 +1,6 @@
+{
+  "name": "ZupZup",
+  "description": "Game 3D Party Knockout dengan 13 map, mode Rank, dan dukungan online maupun offline.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

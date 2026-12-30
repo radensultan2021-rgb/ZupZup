@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">ZupZup</string>
+    <string name="status_online">Online — Multiplayer aktif</string>
+    <string name="status_offline">Mode Offline — Permainan tetap berjalan</string>
+    <string name="exit_confirm_message">Tekan kembali sekali lagi untuk keluar dari ZupZup</string>
+    <string name="file_saved_message">File berhasil disimpan</string>
+    <string name="file_save_error_message">Gagal menyimpan file</string>
+    <string name="no_browser_message">Tidak ada aplikasi untuk membuka tautan</string>
+    <string name="webview_content_description">Permainan ZupZup 3D</string>
+</resources>
